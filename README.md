@@ -8,4 +8,4 @@ Hosted free on GitHub Pages at https://brodykn97-alt.github.io/missing-piece-leg
 - [Privacy Policy](https://brodykn97-alt.github.io/missing-piece-legal/privacy.html)
 - [Terms of Service](https://brodykn97-alt.github.io/missing-piece-legal/terms.html)
 
-Support: support@missingpiecegame.com
+Support: missingpiecegame.support@gmail.com
